@@ -7,7 +7,7 @@ window.BRZA_CONFIG = {
   brandName: "BRZA",
   domain: "brza.pk",
   tagline: "Elegance, Crafted to Last.",
-  whatsappNumber: "923001234567", // Replace with your official BRZA WhatsApp Business number (digits only, country code first)
+  whatsappNumber: "923009681128", // Country code and number only; used to open BRZA WhatsApp chats.
   businessEmail: "concierge@brza.pk",
   instagramUrl: "https://instagram.com/brza.pk",
   facebookUrl: "https://facebook.com/brza.pk",

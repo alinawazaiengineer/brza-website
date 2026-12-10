@@ -29,7 +29,7 @@ BRZA.escape = str => String(str ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;",
 BRZA.money = amount => (window.BRZA_CONFIG?.currencySymbol || "Rs. ") + Number(amount || 0).toLocaleString("en-PK");
 
 BRZA.whatsappUrl = message => {
-  const number = window.BRZA_CONFIG?.whatsappNumber || "923001234567";
+  const number = window.BRZA_CONFIG?.whatsappNumber || "923009681128";
   return `https://wa.me/${number}?text=${encodeURIComponent(message)}`;
 };
 
