@@ -1334,46 +1334,6 @@ em {
   line-height: 1.75;
 }
 
-.story-image-caption {
-  position: absolute;
-  bottom: 20px;
-  left: 20px;
-  padding: 9px 12px;
-  border: 1px solid rgba(255, 252, 248, 0.65);
-  background: rgba(41, 35, 31, 0.54);
-  color: var(--ivory);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-}
-
-.story-quote {
-  margin: 28px 0;
-  padding: 18px 22px;
-  border-left: 2px solid var(--gold-rich);
-  background: rgba(232, 217, 198, 0.24);
-}
-
-.story-quote p {
-  margin: 0;
-  color: var(--deep-charcoal);
-  font-family: var(--font-serif);
-  font-size: 1.45rem;
-  font-style: italic;
-  line-height: 1.35;
-}
-
-.story-quote cite {
-  display: block;
-  margin-top: 12px;
-  color: var(--gold-muted);
-  font-family: var(--font-sans);
-  font-size: 0.62rem;
-  font-style: normal;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-}
-
 /* =========================================================
    Testimonial Cards
    ========================================================= */
@@ -3061,28 +3021,6 @@ em {
   box-shadow: 0 12px 30px rgba(37, 211, 102, 0.5);
 }
 
-.wa-tooltip {
-  position: absolute;
-  right: 70px;
-  background: var(--espresso);
-  color: var(--gold-glow);
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  padding: 6px 14px;
-  border-radius: var(--radius-pill);
-  white-space: nowrap;
-  box-shadow: var(--shadow-md);
-  border: 1px solid var(--gold-rich);
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.25s ease;
-}
-
-.whatsapp-float-btn:hover .wa-tooltip {
-  opacity: 1;
-}
-
 /* =========================================================
    Responsive Breakpoints
    ========================================================= */
@@ -3262,7 +3200,6 @@ body[data-page="home"] .luxury-header.scrolled {
   width: 128px;
   height: 74px;
   object-fit: contain;
-  mix-blend-mode: multiply;
 }
 
 .header-center.desktop-nav {
@@ -3482,7 +3419,7 @@ body[data-page="home"] .luxury-header.scrolled {
 
 .atelier-edit {
   overflow: hidden;
-  background: #30241e;
+  background: var(--deep-charcoal);
   color: var(--ivory);
 }
 
@@ -3596,23 +3533,6 @@ body[data-page="home"] .luxury-header.scrolled {
   filter: saturate(0.82);
 }
 
-.atelier-note {
-  position: absolute;
-  right: -14px;
-  bottom: 26px;
-  max-width: 190px;
-  padding: 13px 17px;
-  border: 1px solid rgba(232, 217, 198, 0.55);
-  border-radius: 4px 18px 4px 18px;
-  background: rgba(255, 252, 248, 0.92);
-  box-shadow: 0 12px 32px rgba(26, 18, 11, 0.2);
-  color: #44372d;
-  font-family: var(--font-serif);
-  font-size: 1.08rem;
-  font-style: italic;
-  line-height: 1.2;
-}
-
 .home-featured-section {
   padding-top: clamp(70px, 8vw, 110px);
 }
@@ -3707,10 +3627,6 @@ body[data-page="home"] .luxury-header.scrolled {
 
 .home-featured-section .quickview-pill-btn {
   z-index: 3;
-}
-
-.story-split-section {
-  background: #f3eee6;
 }
 
 .story-img-col {
@@ -3813,10 +3729,6 @@ body[data-page="home"] .luxury-header.scrolled {
   .atelier-edit-inner {
     grid-template-columns: 1fr 0.9fr;
     gap: 28px;
-  }
-
-  .atelier-note {
-    right: -8px;
   }
 
   .home-featured-section .product-grid {
@@ -3933,14 +3845,6 @@ body[data-page="home"] .luxury-header.scrolled {
   .atelier-image-wrap {
     width: min(78%, 310px);
     justify-self: center;
-  }
-
-  .atelier-note {
-    right: -12px;
-    bottom: 18px;
-    max-width: 160px;
-    padding: 11px 13px;
-    font-size: 0.98rem;
   }
 
   .home-featured-section .section-head-split {
@@ -5067,11 +4971,6 @@ canvas {
 
   .luxury-product-card .current-price {
     font-size: 0.92rem;
-  }
-
-  /* Prevent negative margin overflow */
-  .atelier-note {
-    right: 8px;
   }
 
   .reviews-marquee {

@@ -103,7 +103,7 @@ BRZA.layout = {
               <span class="bar"></span>
             </button>
             <a class="brand-logo" href="${b}index.html" aria-label="BRZA Luxury Jewellery Home">
-              <img class="header-brand-image" src="${b}images/logo-400.webp" alt="BRZA">
+              <img class="header-brand-image" src="${b}images/logo-transparent.png" alt="BRZA logo">
             </a>
           </div>
 
@@ -331,7 +331,6 @@ BRZA.layout = {
 
       <!-- Floating WhatsApp Concierge Widget -->
       <a class="whatsapp-float-btn" href="#" data-whatsapp-concierge aria-label="Chat with BRZA Concierge on WhatsApp">
-        <span class="wa-tooltip">Styling &amp; COD Concierge</span>
         ${i.whatsapp}
       </a>
     `;
