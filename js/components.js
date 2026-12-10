@@ -90,9 +90,7 @@ BRZA.layout = {
     return `
       <div class="announcement-bar">
         <div class="announcement-content">
-          <span>Complimentary Insured Delivery Over Rs. 5,000</span>
-          <span class="sep">✦</span>
-          <span>Cash on Delivery &amp; WhatsApp Concierge Across Pakistan</span>
+          <span>Shop Now &amp; Enjoy Free Delivery Across Pakistan!</span>
         </div>
       </div>
       <header class="luxury-header" id="luxury-header">
@@ -331,6 +329,7 @@ BRZA.layout = {
 
       <!-- Floating WhatsApp Concierge Widget -->
       <a class="whatsapp-float-btn" href="#" data-whatsapp-concierge aria-label="Chat with BRZA Concierge on WhatsApp">
+        <span class="wa-tooltip">Order Now</span>
         ${i.whatsapp}
       </a>
     `;
@@ -352,12 +351,19 @@ BRZA.layout = {
     const header = document.getElementById("luxury-header");
 
     // Scroll header background blur transition
+    const isHomePage = document.body.dataset.page === "home";
+    const revealHomeHeader = () => {
+      if (isHomePage) header?.classList.add("is-visible");
+    };
     const handleScroll = () => {
       if (!header) return;
       if (window.scrollY > 40) {
         header.classList.add("scrolled");
       } else {
         header.classList.remove("scrolled");
+      }
+      if (isHomePage) {
+        header.classList.toggle("is-visible", window.scrollY > 0);
       }
 
       const heroLogo = document.querySelector(".home-hero-logo");
@@ -379,6 +385,13 @@ BRZA.layout = {
     };
     window.addEventListener("scroll", handleScroll, { passive: true });
     window.addEventListener("resize", handleScroll, { passive: true });
+    if (isHomePage) {
+      window.addEventListener("pointermove", event => {
+        if (header && event.clientY <= header.offsetHeight) revealHomeHeader();
+      }, { passive: true });
+      window.addEventListener("pointerdown", revealHomeHeader, { once: true, passive: true });
+      header?.addEventListener("focusin", revealHomeHeader);
+    }
     handleScroll();
 
     // Mobile menu toggle

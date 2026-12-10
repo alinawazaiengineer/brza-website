@@ -320,7 +320,6 @@ em {
   color: var(--ivory);
   font-size: 0.72rem;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 8px 16px;
   text-align: center;
   position: relative;
@@ -3021,6 +3020,32 @@ em {
   box-shadow: 0 12px 30px rgba(37, 211, 102, 0.5);
 }
 
+.wa-tooltip {
+  position: absolute;
+  top: 50%;
+  right: 70px;
+  padding: 6px 14px;
+  border: 1px solid var(--gold-rich);
+  border-radius: var(--radius-pill);
+  background: var(--espresso);
+  box-shadow: var(--shadow-md);
+  color: var(--gold-glow);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-50%) translateX(6px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.whatsapp-float-btn:hover .wa-tooltip,
+.whatsapp-float-btn:focus-visible .wa-tooltip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
 /* =========================================================
    Responsive Breakpoints
    ========================================================= */
@@ -3178,19 +3203,26 @@ body[data-page="home"] .announcement-bar {
 body[data-page="home"] .luxury-header {
   position: fixed;
   top: 0;
-  transform: translateY(0);
-  opacity: 1;
-  pointer-events: auto;
-  background: rgba(255, 252, 248, 0.86);
+  transform: translateY(-100%);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  background: rgba(255, 252, 248, 0.68);
   border-bottom-color: transparent;
   box-shadow: none;
+  transition: transform 0.35s ease, opacity 0.35s ease, background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, visibility 0s linear 0.35s;
 }
 
-body[data-page="home"] .luxury-header.scrolled {
+body[data-page="home"] .luxury-header.is-visible {
   transform: translateY(0);
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
-  background: rgba(255, 252, 248, 0.86);
+  transition-delay: 0s;
+}
+
+body[data-page="home"] .luxury-header.is-visible.scrolled {
+  background: rgba(255, 252, 248, 0.78);
   border-bottom-color: rgba(232, 217, 198, 0.7);
   box-shadow: 0 8px 26px rgba(41, 35, 31, 0.08);
 }
@@ -5220,5 +5252,114 @@ canvas {
 
   .category-section .cat-showcase-card {
     min-height: 320px;
+  }
+}
+
+.brand-film-section {
+  padding: clamp(48px, 7vw, 96px) var(--gutter);
+  background: var(--ivory);
+}
+
+.brand-film-frame {
+  position: relative;
+  width: min(100%, var(--max-width));
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background: var(--deep-charcoal);
+  box-shadow: var(--shadow-lg);
+}
+
+.brand-film-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.brand-film-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  background: linear-gradient(90deg, rgba(26, 18, 11, 0.68), rgba(26, 18, 11, 0.2) 58%, transparent 100%);
+}
+
+.brand-film-copy {
+  margin: clamp(20px, 6vw, 76px);
+}
+
+@media (max-width: 640px) {
+  .brand-film-section {
+    padding: 48px 16px;
+  }
+
+  .brand-film-frame {
+    aspect-ratio: 4 / 3;
+  }
+
+  .brand-film-overlay {
+    background: linear-gradient(0deg, rgba(26, 18, 11, 0.8), rgba(26, 18, 11, 0.08) 88%);
+  }
+
+  .brand-film-copy {
+    margin: 20px;
+  }
+}
+
+.collections-feature-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 24px);
+  margin-bottom: clamp(36px, 5vw, 60px);
+}
+
+.collections-feature-card {
+  display: block;
+  min-width: 0;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+}
+
+.collections-feature-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  flex: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: cover;
+}
+
+.collections-feature-card .cat-showcase-overlay {
+  position: absolute;
+  inset: 0;
+  justify-content: flex-end;
+  padding: clamp(16px, 3vw, 32px);
+  background: linear-gradient(0deg, rgba(26, 18, 11, 0.86), rgba(26, 18, 11, 0.08) 72%, transparent);
+  color: var(--warm-white);
+}
+
+.collections-feature-card .cat-showcase-overlay h3 {
+  margin-bottom: 4px;
+  color: var(--warm-white);
+  font-size: 1.5rem;
+}
+
+.collections-feature-card .cat-showcase-overlay p {
+  margin-bottom: 16px;
+  color: var(--champagne);
+  font-size: 0.82rem;
+}
+
+@media (max-width: 640px) {
+  .collections-feature-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .collections-feature-card {
+    grid-column: 1 / -1 !important;
+    aspect-ratio: 16 / 10;
   }
 }
