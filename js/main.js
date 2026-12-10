@@ -240,7 +240,7 @@ function initShopPage() {
 // =========================================================
 // 3. PRODUCT DETAIL PAGE CONTROLLER
 // =========================================================
-function initProductPage() {
+function initLegacyProductPage() {
   const target = document.getElementById("product-detail");
   if (!target) return;
 
@@ -618,7 +618,7 @@ function initProductPage() {
     BRZA.toast("Thank you! Your verified collector review has been published.");
     if (revModal) revModal.hidden = true;
     document.body.classList.remove("no-scroll");
-    setTimeout(() => initProductPage(), 400); // re-render
+    setTimeout(() => initLegacyProductPage(), 400); // re-render
   });
 
   // Render Related Pieces

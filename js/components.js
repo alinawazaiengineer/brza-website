@@ -654,11 +654,23 @@ BRZA.openQuickView = (productId) => {
   const modal = document.getElementById("quickview-modal");
   const content = document.getElementById("quickview-content");
   if (!modal || !content) return;
+  const images = Array.from(new Set(product.gallery && product.gallery.length ? product.gallery : [product.image]));
 
   content.innerHTML = `
     <div class="qv-grid">
       <div class="qv-gallery">
-        <img src="${product.image}" alt="${product.name}" class="qv-main-img">
+        <div class="qv-image-stage">
+          <img src="${images[0]}" alt="${product.name}" class="qv-main-img">
+        </div>
+        ${images.length > 1 ? `
+          <div class="qv-thumbs" role="group" aria-label="Product images">
+            ${images.map((image, index) => `
+              <button type="button" class="qv-thumb${index === 0 ? " active" : ""}" data-image="${image}" aria-label="View image ${index + 1} of ${images.length}" aria-pressed="${index === 0}">
+                <img src="${image}" alt="" loading="lazy">
+              </button>
+            `).join("")}
+          </div>
+        ` : ""}
       </div>
       <div class="qv-details">
         <span class="eyebrow">${product.category} · ${product.collection || "FINE EDIT"}</span>
@@ -704,6 +716,20 @@ BRZA.openQuickView = (productId) => {
       </div>
     </div>
   `;
+
+  const qvMainImage = content.querySelector(".qv-main-img");
+  const qvThumbs = content.querySelectorAll(".qv-thumb");
+  qvThumbs.forEach(thumb => {
+    thumb.addEventListener("click", () => {
+      qvMainImage.src = thumb.dataset.image;
+      qvThumbs.forEach(button => {
+        button.classList.remove("active");
+        button.setAttribute("aria-pressed", "false");
+      });
+      thumb.classList.add("active");
+      thumb.setAttribute("aria-pressed", "true");
+    });
+  });
 
   let selectedSize = product.sizes ? product.sizes[0] : null;
   const pills = content.querySelectorAll("#qv-size-pills .size-pill");

@@ -276,7 +276,8 @@ const PRODUCTS = [
     image: "images/products/earrings/earring-jhumka-pink-1.jpg",
     gallery: [
       "images/products/earrings/earring-jhumka-pink-1.jpg",
-      "images/products/earrings/earring-jhumka-pink-2.jpg"
+      "images/products/earrings/earring-jhumka-pink-2.jpg",
+      "images/products/earrings/earring-jhumka-pink-model.jpg"
     ],
     description: "Hand-embellished blush jhumka drops suspended within delicate pearl-trimmed hoops—a playful, contemporary nod to heritage craftsmanship.",
     details: [
@@ -334,7 +335,8 @@ const PRODUCTS = [
     image: "images/products/earrings/earring-crown-1.jpg",
     gallery: [
       "images/products/earrings/earring-crown-1.jpg",
-      "images/products/earrings/earring-crown-2.jpg"
+      "images/products/earrings/earring-crown-2.jpg",
+      "images/products/earrings/earring-crown-detail.jpg"
     ],
     description: "A regal crown-shaped statement piece encrusted with micro-faceted crystals for refined sparkle on scarves, lapels, or occasion styling.",
     details: [
@@ -363,7 +365,9 @@ const PRODUCTS = [
     image: "images/products/bracelets/bracelet-pearl-1.jpg",
     gallery: [
       "images/products/bracelets/bracelet-pearl-1.jpg",
-      "images/products/bracelets/bracelet-pearl-box.jpg"
+      "images/products/bracelets/bracelet-pearl-box.jpg",
+      "images/products/bracelets/bracelet-pearl-model-1.jpg",
+      "images/products/bracelets/bracelet-pearl-model-2.jpg"
     ],
     description: "Lustrous hand-strung pearl bangles accented with delicate crystal spacers and cascading pearl jhumkas—a showstopping bridal heirloom.",
     details: [
@@ -392,7 +396,8 @@ const PRODUCTS = [
     image: "images/products/bracelets/bracelet-roman-1.jpg",
     gallery: [
       "images/products/bracelets/bracelet-roman-1.jpg",
-      "images/products/bracelets/bracelet-roman-model.jpg"
+      "images/products/bracelets/bracelet-roman-model.jpg",
+      "images/products/bracelets/bracelet-roman-detail.jpg"
     ],
     description: "A sleek hinged gold-toned bangle inlaid with luminous oval mother-of-pearl-inspired medallions and subtle Roman-numeral detailing.",
     details: [
@@ -421,7 +426,8 @@ const PRODUCTS = [
     image: "images/products/bracelets/bracelet-heritage-1.jpg",
     gallery: [
       "images/products/bracelets/bracelet-heritage-1.jpg",
-      "images/products/bracelets/bracelet-heritage-model.jpg"
+      "images/products/bracelets/bracelet-heritage-model.jpg",
+      "images/products/bracelets/bracelet-heritage-detail.jpg"
     ],
     description: "An opulent multi-piece gold-toned bangle stack finished with intricate filigree textures and delicate ghungroo-inspired drops.",
     details: [
