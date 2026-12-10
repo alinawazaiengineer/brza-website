@@ -568,6 +568,12 @@ em {
   gap: 10px;
 }
 
+.drawer-sublink svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
 .drawer-footer {
   margin-top: auto;
   padding-top: 30px;
