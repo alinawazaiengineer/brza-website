@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shop Fine Jewellery Collection — BRZA</title>
+  <meta name="description" content="Explore the complete BRZA jewellery collection: 18k gold vermeil rings, diamond solitaires, sculpted hoops, chains, and bracelets. Delivery across Pakistan.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shop Fine Jewellery — BRZA">
+  <meta property="og:description" content="Contemporary luxury jewellery crafted with 18k gold vermeil and fine stones.">
+  <meta property="og:image" content="images/hero-ring.webp">
+  <meta name="theme-color" content="#29231F">
+  
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script defer src="js/config.js"></script>
+  <script defer src="js/products.js"></script>
+  <script defer src="js/reviews.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/wishlist.js"></script>
+  <script defer src="js/components.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body data-page="shop">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <!-- Page Hero Banner -->
+    <section class="section-pad" style="background:var(--ivory); border-bottom:1px solid var(--champagne); padding:clamp(40px, 6vw, 70px) 0;">
+      <div class="container section-head" style="margin-bottom:0;">
+        <span class="eyebrow">THE COMPLETE CATALOGUE</span>
+        <h1>Everyday Pieces.<br><em>Extraordinary Feeling.</em></h1>
+        <p class="desc">A considered collection of contemporary fine jewellery designed to mark moments or elevate daily rituals.</p>
+      </div>
+    </section>
+
+    <!-- Shop Toolbar & Products Grid -->
+    <section class="section-pad container">
+      <!-- Quick Filter Chips -->
+      <div class="category-filter-chips">
+        <button class="cat-chip active" data-filter-cat="all" type="button">All Pieces</button>
+        <button class="cat-chip" data-filter-cat="Rings" type="button">Fine Rings</button>
+        <button class="cat-chip" data-filter-cat="Necklaces" type="button">Pendants & Chains</button>
+        <button class="cat-chip" data-filter-cat="Earrings" type="button">Sculpted Earrings</button>
+        <button class="cat-chip" data-filter-cat="Bracelets" type="button">Cuffs & Bracelets</button>
+      </div>
+
+      <!-- Toolbar Dropdown Controls -->
+      <div class="shop-toolbar">
+        <p id="product-count" class="muted" style="font-weight:600; font-size:0.9rem;">Loading collection…</p>
+        
+        <div class="shop-controls">
+          <input type="search" id="shop-search-input" class="shop-select" placeholder="Search pieces…" aria-label="Search jewellery">
+          <select id="category-filter" class="shop-select" aria-label="Filter by Category">
+            <option value="all">Category: All</option>
+            <option value="Rings">Rings</option>
+            <option value="Necklaces">Necklaces</option>
+            <option value="Earrings">Earrings</option>
+            <option value="Bracelets">Bracelets</option>
+          </select>
+
+          <select id="collection-filter" class="shop-select" aria-label="Filter by Collection">
+            <option value="all">Collection: All</option>
+            <option value="Solitaire & Diamonds">Solitaire & Diamonds</option>
+            <option value="Modern Everyday">Modern Everyday</option>
+            <option value="The Heritage Atelier">The Heritage Atelier</option>
+            <option value="Bridal & Occasion">Bridal & Occasion</option>
+          </select>
+
+          <select id="price-filter" class="shop-select" aria-label="Filter by Price">
+            <option value="all">Price: Any</option>
+            <option value="under-3000">Under Rs. 3,000</option>
+            <option value="3000-5000">Rs. 3,000 – 5,000</option>
+            <option value="over-5000">Over Rs. 5,000</option>
+          </select>
+
+          <select id="sort-products" class="shop-select" aria-label="Sort Pieces">
+            <option value="featured">Sort: Featured</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Main Product Grid -->
+      <div class="product-grid" id="shop-products"></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

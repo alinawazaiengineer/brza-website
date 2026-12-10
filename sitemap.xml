@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://yourdomain.pk with your real domain -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://yourdomain.pk/index.html</loc></url>
+  <url><loc>https://yourdomain.pk/shop.html</loc></url>
+  <url><loc>https://yourdomain.pk/about.html</loc></url>
+  <url><loc>https://yourdomain.pk/contact.html</loc></url>
+</urlset>

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Curated Fine Jewellery Collections — BRZA</title>
+  <meta name="description" content="Explore BRZA's themed collections: The Solitaire Edit, Modern Everyday, The Heritage Atelier, and Bridal & Occasion fine jewellery.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Curated Jewellery Collections — BRZA">
+  <meta property="og:description" content="Curated edits of contemporary fine jewellery for life's celebrated milestones.">
+  <meta property="og:image" content="images/hero-ring.webp">
+  <meta name="theme-color" content="#29231F">
+  
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script defer src="js/config.js"></script>
+  <script defer src="js/products.js"></script>
+  <script defer src="js/reviews.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/wishlist.js"></script>
+  <script defer src="js/components.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body data-page="collections">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <!-- Collections Page Hero -->
+    <section class="section-pad" style="background:var(--ivory); border-bottom:1px solid var(--champagne); padding:clamp(40px, 6vw, 70px) 0;">
+      <div class="container section-head" style="margin-bottom:0;">
+        <span class="eyebrow">THE BRZA EDITS</span>
+        <h1>Curated For Every<br><em>Chapter & Milestone.</em></h1>
+        <p class="desc">Each BRZA collection explores a distinct aesthetic philosophy—from the architectural minimalism of everyday wear to the eternal opulence of bridal heirlooms.</p>
+      </div>
+    </section>
+
+    <!-- Editorial Collection Feature Strips -->
+    <section class="container section-pad" style="padding-bottom:0;">
+      <div class="category-showcase-grid" style="margin-bottom:60px;">
+        <div class="cat-showcase-card" style="aspect-ratio: 16/9; grid-column: span 2;">
+          <img src="images/editorial-rings.jpg" alt="The Solitaire & Diamond Edit">
+          <div class="cat-showcase-overlay">
+            <span class="eyebrow light">COLLECTION 01</span>
+            <h3>Solitaire & Diamonds</h3>
+            <p>Four-prong knife-edge settings, optical fire, and radiant pavé bands.</p>
+            <a href="shop.html?collection=Solitaire" class="btn btn-gold btn-xs" style="width:fit-content;">Shop Solitaire ↗</a>
+          </div>
+        </div>
+
+        <div class="cat-showcase-card" style="aspect-ratio: 16/9; grid-column: span 2;">
+          <img src="images/portrait-model.png" alt="Modern Everyday Collection">
+          <div class="cat-showcase-overlay">
+            <span class="eyebrow light">COLLECTION 02</span>
+            <h3>Modern Everyday</h3>
+            <p>Sculpted hoops, paperclip chains, and buttery comfort rings for daily rituals.</p>
+            <a href="shop.html?collection=Everyday" class="btn btn-gold btn-xs" style="width:fit-content;">Shop Everyday ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category & Highlight Collections -->
+      <div class="category-showcase-grid" style="margin-bottom:40px;">
+        <a href="shop.html?category=Rings" class="cat-showcase-card">
+          <img src="images/products/rings/ring-amber-1.jpg" alt="Rings Collection" loading="lazy">
+          <div class="cat-showcase-overlay"><h3>Rings</h3><p>Solitaires, halos &amp; stacking bands</p></div>
+        </a>
+        <a href="shop.html?category=Necklaces" class="cat-showcase-card">
+          <img src="images/products/necklaces/necklace-lariat-model.jpg" alt="Necklaces Collection" loading="lazy">
+          <div class="cat-showcase-overlay"><h3>Necklaces</h3><p>Lariats, pendants &amp; sets</p></div>
+        </a>
+        <a href="shop.html?category=Earrings" class="cat-showcase-card">
+          <img src="images/products/earrings/earring-emerald-1.jpg" alt="Earrings Collection" loading="lazy">
+          <div class="cat-showcase-overlay"><h3>Earrings</h3><p>Drops, studs &amp; heritage jhumkas</p></div>
+        </a>
+        <a href="shop.html?category=Bracelets" class="cat-showcase-card">
+          <img src="images/products/bracelets/bracelet-roman-model.jpg" alt="Bracelets Collection" loading="lazy">
+          <div class="cat-showcase-overlay"><h3>Bracelets</h3><p>Bangles, cuffs &amp; chains</p></div>
+        </a>
+        <a href="shop.html?filter=new" class="cat-showcase-card">
+          <img src="images/products/rings/ring-rose-wrap-1.jpg" alt="New Arrivals Collection" loading="lazy">
+          <div class="cat-showcase-overlay"><h3>New Arrivals</h3><p>Latest seasonal editions</p></div>
+        </a>
+        <a href="shop.html?filter=bestsellers" class="cat-showcase-card">
+          <img src="images/products/bracelets/bracelet-pearl-box.jpg" alt="Bestsellers Collection" loading="lazy">
+          <div class="cat-showcase-overlay"><h3>Bestsellers</h3><p>Most-loved client favourites</p></div>
+        </a>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="category-filter-chips" style="justify-content:center; margin-bottom:40px;">
+        <button class="cat-chip active" data-collection-tab="all" type="button">All Curations</button>
+        <button class="cat-chip" data-collection-tab="Solitaire & Diamonds" type="button">Solitaire & Diamonds</button>
+        <button class="cat-chip" data-collection-tab="Modern Everyday" type="button">Modern Everyday</button>
+        <button class="cat-chip" data-collection-tab="The Heritage Atelier" type="button">The Heritage Atelier</button>
+        <button class="cat-chip" data-collection-tab="Bridal & Occasion" type="button">Bridal & Occasion</button>
+      </div>
+
+      <!-- Curated Products Grid -->
+      <div class="product-grid" id="collections-products-grid"></div>
+    </section>
+
+    <!-- Atelier Heritage Note -->
+    <section class="section-pad container">
+      <div class="story-split-grid" style="background:var(--ivory); padding:clamp(30px, 5vw, 60px); border-radius:var(--radius-card); border:1px solid var(--champagne);">
+        <div>
+          <span class="eyebrow">BESPOKE STYLING</span>
+          <h2>Looking for a <em>Curated Gift?</em></h2>
+          <p class="story-lead">Our concierge team helps you pair rings, necklaces, earrings, and bridal sets for weddings, anniversaries, and everyday gifting.</p>
+          <a class="btn btn-gold" href="#" data-whatsapp-concierge>Consult Concierge on WhatsApp ↗</a>
+        </div>
+        <div class="story-values-list" style="margin-bottom:0;">
+          <li>
+            <span class="icon-tick">✦</span>
+            <div><strong>Personal Styling Advice</strong><p class="muted">Live photo &amp; pairing recommendations via WhatsApp before you order.</p></div>
+          </li>
+          <li>
+            <span class="icon-tick">✦</span>
+            <div><strong>Gift-Ready Presentation</strong><p class="muted">Every order arrives in a cushioned BRZA keepsake box.</p></div>
+          </li>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

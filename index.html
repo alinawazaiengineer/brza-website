@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BRZA — Contemporary Luxury Jewellery | Rings, Necklaces, Earrings</title>
+  <meta name="description" content="Discover BRZA's luxury edit of contemporary jewellery. Curated rings, pendant necklaces, sculpted earrings, and bridal bracelets delivered across Pakistan.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BRZA — Elegance, Crafted to Last.">
+  <meta property="og:description" content="Discover timeless jewellery designed to make every moment unforgettable.">
+  <meta property="og:image" content="images/hero/hero-female-editorial.jpg">
+  <meta name="theme-color" content="#29231F">
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Core Scripts -->
+  <script defer src="js/config.js"></script>
+  <script defer src="js/products.js"></script>
+  <script defer src="js/reviews.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/wishlist.js"></script>
+  <script defer src="js/components.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body data-page="home">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <!-- 1. Editorial Female & Product Hero Section -->
+    <section class="brza-hero" aria-label="BRZA Featured Jewellery">
+      <div class="container brza-hero-grid">
+        <div class="brza-hero-media">
+          <div class="brza-hero-portrait">
+            <img src="images/hero/hero-female-editorial.jpg" alt="Model wearing BRZA layered emerald and pearl necklace with matching earrings" fetchpriority="high">
+          </div>
+          <div class="brza-hero-product-strip" aria-label="Featured jewellery categories">
+            <a href="shop.html?category=Rings" class="hero-mini-card">
+              <img src="images/hero/hero-emerald-ring.jpg" alt="BRZA Emerald Halo Ring">
+              <span>Rings</span>
+            </a>
+            <a href="shop.html?category=Necklaces" class="hero-mini-card">
+              <img src="images/hero/hero-emerald-pendant.jpg" alt="BRZA Emerald Pendant Necklace">
+              <span>Necklaces</span>
+            </a>
+            <a href="shop.html?category=Earrings" class="hero-mini-card">
+              <img src="images/hero/hero-emerald-earrings.jpg" alt="BRZA Emerald Drop Earrings">
+              <span>Earrings</span>
+            </a>
+            <a href="shop.html?category=Bracelets" class="hero-mini-card">
+              <img src="images/hero/hero-tennis-bracelet.jpg" alt="BRZA Tennis Bracelet">
+              <span>Bracelets</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="brza-hero-copy">
+          <span class="eyebrow">CONTEMPORARY LUXURY · BRZA.PK</span>
+          <h1>Elegance, Crafted to Last.</h1>
+          <p class="brza-hero-sub">Discover timeless jewellery designed to make every moment unforgettable.</p>
+          <div class="brza-hero-ctas">
+            <a href="collections.html" class="btn btn-gold">EXPLORE COLLECTION</a>
+            <a href="about.html" class="btn btn-outline">DISCOVER BRZA</a>
+          </div>
+          <p class="brza-hero-trust">Complimentary insured delivery over Rs. 5,000 · Cash on Delivery across Pakistan</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Featured Collections -->
+    <section class="section-pad container category-section">
+      <div class="section-head">
+        <span class="eyebrow">FEATURED COLLECTIONS</span>
+        <h2>Find your <em>everyday</em></h2>
+      </div>
+
+      <div class="category-showcase-grid">
+        <a href="shop.html?category=Rings" class="cat-showcase-card">
+          <img src="images/products/rings/ring-amber-1.jpg" alt="BRZA Fine Rings Collection" loading="lazy">
+          <div class="cat-showcase-overlay">
+            <h3>Rings</h3>
+            <p>Solitaires, halos &amp; stacking bands</p>
+          </div>
+        </a>
+
+        <a href="shop.html?category=Necklaces" class="cat-showcase-card">
+          <img src="images/products/necklaces/necklace-lariat-model.jpg" alt="BRZA Pendants & Necklaces Collection" loading="lazy">
+          <div class="cat-showcase-overlay">
+            <h3>Necklaces</h3>
+            <p>Lariats, pendants &amp; coordinated sets</p>
+          </div>
+        </a>
+
+        <a href="shop.html?category=Earrings" class="cat-showcase-card">
+          <img src="images/products/earrings/earring-emerald-1.jpg" alt="BRZA Earrings Collection" loading="lazy">
+          <div class="cat-showcase-overlay">
+            <h3>Earrings</h3>
+            <p>Drops, studs &amp; heritage jhumkas</p>
+          </div>
+        </a>
+
+        <a href="shop.html?category=Bracelets" class="cat-showcase-card">
+          <img src="images/products/bracelets/bracelet-roman-model.jpg" alt="BRZA Bracelets & Bangles Collection" loading="lazy">
+          <div class="cat-showcase-overlay">
+            <h3>Bracelets</h3>
+            <p>Bangles, cuffs &amp; delicate chains</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. Bestselling Jewellery -->
+    <section class="section-pad container home-featured-section" id="bestsellers">
+      <div class="section-head-split">
+        <div>
+          <span class="eyebrow">COLLECTOR FAVOURITES</span>
+          <h2>Bestselling <em>Jewellery</em></h2>
+        </div>
+        <a class="text-link" href="shop.html?filter=bestsellers">View all bestsellers ↗</a>
+      </div>
+      <div class="product-grid" id="bestselling-products"></div>
+    </section>
+
+    <!-- 4. New Arrivals -->
+    <section class="section-pad container home-featured-section" id="new-arrivals" style="padding-top: 12px;">
+      <div class="section-head-split">
+        <div>
+          <span class="eyebrow">JUST ARRIVED</span>
+          <h2>New <em>Arrivals</em></h2>
+        </div>
+        <a class="text-link" href="shop.html?filter=new">Explore new arrivals ↗</a>
+      </div>
+      <div class="product-grid" id="new-arrivals-products"></div>
+    </section>
+
+    <!-- 5. Craftsmanship Section -->
+    <section class="atelier-edit" aria-labelledby="atelier-edit-title">
+      <div class="atelier-edit-inner container">
+        <div class="atelier-copy">
+          <span class="eyebrow light">CRAFTSMANSHIP &amp; FINISHING</span>
+          <h2 id="atelier-edit-title">Made to keep.<br><em>Made to give.</em></h2>
+          <p>Every BRZA piece is carefully inspected for balanced weight, smooth clasps, luminous stone settings, and gift-ready velvet presentation—from intimate milestones to everyday poise.</p>
+          <a class="atelier-link" href="collections.html">Explore curated collections <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="atelier-image-wrap">
+          <img src="images/lifestyle/lifestyle-bridal-1.jpg" alt="BRZA jewellery styled for a special occasion" class="atelier-still" loading="lazy">
+          <span class="atelier-note">Considered detail in every silhouette.</span>
+        </div>
+      </div>
+      <div class="atelier-marquee" aria-label="Explore our wedding, winter and everyday edits">
+        <div class="atelier-marquee-track" aria-hidden="true">
+          <span>Bridal &amp; Occasion</span><i>✳</i><span>Modern Everyday</span><i>✳</i><span>Heritage Atelier</span><i>✳</i>
+          <span>Bridal &amp; Occasion</span><i>✳</i><span>Modern Everyday</span><i>✳</i><span>Heritage Atelier</span><i>✳</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Brand Story Split Section -->
+    <section class="section-pad story-split-section">
+      <div class="container story-split-grid">
+        <div class="story-img-col">
+          <img src="images/lifestyle/lifestyle-emerald-1.jpg" alt="BRZA jewellery brand story editorial" loading="lazy">
+        </div>
+        <div class="story-content-col">
+          <span class="eyebrow">OUR BRAND STORY</span>
+          <h2>Made for today.<br><em>Meant to be kept.</em></h2>
+          <p class="story-lead">
+            BRZA began with a clear conviction: fine-looking jewellery should feel effortless, trustworthy, and deeply personal—bridging contemporary minimal silhouettes with the warmth of South Asian celebrations.
+          </p>
+          <ul class="story-values-list">
+            <li>
+              <span class="icon-tick">✓</span>
+              <div>
+                <strong>Curated Design Language</strong>
+                <p class="muted">Warm champagne tones, balanced proportions, and pieces you can wear solo or stacked.</p>
+              </div>
+            </li>
+            <li>
+              <span class="icon-tick">✓</span>
+              <div>
+                <strong>Honest Presentation</strong>
+                <p class="muted">True product photography, transparent PKR pricing, and clear care guidance.</p>
+              </div>
+            </li>
+            <li>
+              <span class="icon-tick">✓</span>
+              <div>
+                <strong>Personal Concierge</strong>
+                <p class="muted">Direct WhatsApp styling and sizing support before and after every order.</p>
+              </div>
+            </li>
+          </ul>
+          <a class="btn btn-dark" href="about.html">Discover BRZA ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Why Choose BRZA -->
+    <section class="section-pad why-brza-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">THE BRZA PROMISE</span>
+          <h2>Why Choose <em>BRZA</em></h2>
+        </div>
+        <div class="why-brza-grid">
+          <article class="why-card">
+            <span class="why-num">01</span>
+            <h3>Refined Aesthetics</h3>
+            <p>Pieces selected for clean lines, warm finishes, and effortless transition from daywear to evening occasions.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-num">02</span>
+            <h3>Inspected Before Dispatch</h3>
+            <p>Every clasp, prong, and finish is checked prior to packing so your piece arrives ready to wear or gift.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-num">03</span>
+            <h3>Insured Nationwide Delivery</h3>
+            <p>Complimentary delivery across Pakistan on orders over Rs. 5,000, with Cash on Delivery available.</p>
+          </article>
+          <article class="why-card">
+            <span class="why-num">04</span>
+            <h3>WhatsApp Concierge</h3>
+            <p>Direct human assistance for ring sizing, gifting notes, and order confirmation in minutes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Customer Reviews (Immediately before Newsletter) -->
+    <section class="section-pad container">
+      <div class="section-head">
+        <span class="eyebrow">COLLECTOR IMPRESSIONS · SAMPLE REVIEWS</span>
+        <h2>Loved Across <em>Pakistan</em></h2>
+        <p class="desc">Sample client reflections illustrating the BRZA unboxing, gifting, and everyday wear experience.</p>
+      </div>
+      <div class="reviews-marquee">
+        <div class="testimonials-grid" id="home-reviews-grid" aria-label="Customer reviews"></div>
+      </div>
+    </section>
+
+    <!-- 9. Newsletter Signup -->
+    <section class="section-pad" style="background:var(--ivory); border-top:1px solid var(--champagne);">
+      <div class="container section-head">
+        <span class="eyebrow">THE BRZA CIRCLE</span>
+        <h2>A little <em>something lovely</em></h2>
+        <p class="desc">First looks at new editions, styling notes, and 10% off your first order with code BRZA10.</p>
+        <div style="max-width:480px; margin:28px auto 0;">
+          <form class="newsletter-form" onsubmit="event.preventDefault(); BRZA.toast('Welcome to the BRZA Circle! Your voucher code is BRZA10'); this.reset();">
+            <input type="email" placeholder="Your email address" aria-label="Your email address" required style="background:#FFF; color:var(--deep-charcoal); border-color:var(--border-input);">
+            <button type="submit" class="btn btn-gold btn-sm">Join Circle</button>
+          </form>
+        </div>
+        <p class="newsletter-fine-print">Demo newsletter form. Your inbox stays yours.</p>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>
